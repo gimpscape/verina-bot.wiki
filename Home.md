@@ -1,0 +1,1 @@
+Verina adalah bot telegram asisten group GimpScape
